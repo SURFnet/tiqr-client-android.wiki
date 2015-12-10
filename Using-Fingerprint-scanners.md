@@ -15,9 +15,7 @@ Devices that support Android Fingerprint API are currently (09-12-2015):
 
 
 
-***
-
-###Related articles/Sources 
+_Related articles/Sources _
 - [Fingerprint Authentication](http://developer.android.com/about/versions/marshmallow/android-6.0.html#fingerprint-authentication)
 - [Samsung Fingerprint API](http://developer.samsung.com/galaxy#pass)
 - [When is Android Marshmallow coming to my phone](http://www.pocket-lint.com/news/134946-when-is-android-6-0-marshmallow-coming-to-my-phone)
